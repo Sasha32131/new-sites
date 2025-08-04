@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Alexander Minikhanov Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+  <style>
+    html {
+      scroll-behavior: auto; 
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="sidebar">
+    <a class="sidebar-1" data-target="home">Home</a>
+    <a class="sidebar-1" data-target="about">About</a>
+    <a class="sidebar-1" data-target="portfolio">Portfolio</a>
+    <a class="sidebar-1" data-target="contact">Contact</a>
+  </div>
+
+  <p class="icons">
+    <i class="fas fa-code" style="font-size: 24px;"></i>
+    <i class="fas fa-user" style="font-size: 24px;"></i>
+  </p>
+
+
+  <h2 class="header" id="home">Welcome to my portfolio website</h2>
+
+<div class="sidebar-2">
+  <a class="sidebar-mini" data-target="about">About <i class="fas fa-plus icon"></i></a>
+  <a class="sidebar-mini" data-target="portfolio">Portfolio <i class="fas fa-arrow-right icon"></i></a>
+  <a class="sidebar-mini" data-target="contact">Contact <i class="fas fa-envelope icon"></i></a>
+</div>
+
+
+  <a class="name" href="">название сайта</a>
+
+  <h2 class="header-about" id="about">About me</h2>
+  <div class="about-me">
+    <h3>Hi, I'm <br>Alexander Minikhanov</h3>
+    <h5>A beginner Frontend developer.<br> I started learning programming <br>in mid-2025 and have been actively developing websites ever since.</h5>
+    <a class="sammary" href="">sammary</a>
+  </div>
+
+  <h2 class="header-portfolio" id="portfolio">Portfolio Showcase</h2>
+  <div class="sidebar-portfolio">
+    <button id="button">Show Project</button>
+  </div>
+
+  <div id="project">
+<div class="project-mini" >
+<div class="project-mini-1" >
+<img class="image" src="d:\Alexandr Programms\проэкты\pay\Screenshot 2025-08-04 153856.png" alt="">
+
+</div>
+</div>
+
+<divclass="project-mini" >
+
+</div>
+
+<div class="project-mini" >
+<div>
+
+</div>
+</div class="project-mini" >
+<div>
+
+</div>
+
+  </div>
+
+ 
+  <h2 id="contact" >Contact</h2>
+  <div id="contact-div" >
+    <p>Email:</p>
+    <p>Telegram:</p>
+  </div>
+<div class="title" >
+<h2>
+ Frontend <br>developer
+</h2>
+<h5>
+  Network & Telecom Student
+
+</h5>
+<p>Menciptakan Website Yang inovatif, Fungsional, dan User- <br>Friendly Untuk Solusi Digital</p>
+<div class="name-prog" >
+<p class="names" >Javascript</p>
+<p class="names" >Html</p>
+<p class="names" >Css</p>
+</div>
+<div>
+<a class="button-1" href ="">Project <i class="fas fa-envelope icon"></i></a>
+<a class="button-1" href="">Contact <i class="fas fa-share-alt"></i></a>
+</div>
+</div>
+ 
+  <script>
+    document.querySelectorAll('.sidebar-1,.sidebar-mini').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const targetId = link.getAttribute('data-target');
+        const section = document.getElementById(targetId);
+        if (section) {
+          section.scrollIntoView({
+            behavior: 'smooth',
+            block: 'center'
+          });
+        }
+      });
+    });
+
+
+   
+    const button = document.getElementById("button");
+    const project = document.getElementById("project");
+
+    button.addEventListener("click", () => {
+      project.style.display = project.style.display === "none" ? "block" : "none";
+    });
+
+    project.style.display = "none";
+  </script>
+
+</body>
+</html>
+
+

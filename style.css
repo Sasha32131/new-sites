@@ -1,0 +1,256 @@
+body {
+  font-family: Arial, sans-serif;
+background-color: rgb(1, 1, 55);
+color: white;
+}
+html {
+  scroll-behavior: smooth;
+}
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 100%;
+  background-color: rgb(0, 0, 10);
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.sidebar-1 {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+.sidebar-1:hover{
+  color: blue;
+}
+
+
+.header {
+  margin-left: 200px;
+  text-align: center;
+  margin-top: 300px;
+  font-size: 32px;
+}
+
+.sidebar-2 {
+  margin-left: 200px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.sidebar-mini {
+  display: inline-block;
+  margin: 10px;
+  padding: 8px 12px;
+  border: 1px solid black;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s ;
+  margin-top: 0;
+  
+  border: 2px solid transparent;
+  background-image: 
+    linear-gradient(rgb(1, 1, 55), rgb(1, 1, 55)),
+    linear-gradient(90deg, gray, black, gray);    
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+
+  animation: gradientBorder 3s linear infinite;
+  background-size: 200% 100%;
+  background-position: 0 0;
+}
+
+@keyframes gradientBorder {
+  0% { background-position: 0% 0; }
+  100% { background-position: 200% 0; }
+}
+
+
+
+
+.header-about {
+  text-align: center;
+  margin-top: 400px;
+  font-size: 28px;
+}
+
+.about-me {
+  margin-left: 200px;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.about-me h3 {
+  font-size: 24px;
+}
+
+.sidebar-portfolio {
+  text-align: center;
+  margin-left: 200px;
+  margin-top: 50px;
+}
+
+#button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: rgb(1, 1, 55);
+  border-radius: 10px;
+  color: white;
+
+ 
+  border: 2px solid transparent;
+  background-image: 
+    linear-gradient(rgb(1, 1, 55), rgb(1, 1, 55)), 
+    linear-gradient(90deg, gray, black, gray);    
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+
+  animation: gradientBorder 3s linear infinite;
+  background-size: 200% 100%;
+  background-position: 0 0;
+}
+
+@keyframes gradientBorder {
+  0% { background-position: 0% 0; }
+  100% { background-position: 200% 0; }
+}
+
+#button:hover {
+  background-color: rgb(0, 0, 200); 
+}
+#project{
+  position: relative;
+  display: flex;
+
+  background-color: aqua;
+
+  height: 20px;
+}
+.image{
+  width: 200px;
+  height: 250px;
+}
+.header-portfolio {
+  margin-left: 200px;
+  text-align: center;
+  margin-top: 400px;
+  font-size: 32px;
+}
+.icons{
+  width: 200px;
+  position: relative;
+  left: 790px;
+top: 290px;
+ display: flex;
+ gap: 10px;
+}
+.fa-code,.fa-user{
+ border: 1px solid black;
+ padding: 3px;
+ border-radius: 10px;
+ 
+}
+.name{
+  color: white;
+  top: 10px;
+  position: relative;
+  left: 780px;
+  border: 1px solid rgb(2, 2, 2) ;
+  border-radius: 10px;
+  padding: 5px;
+  border: 2px solid transparent;
+  background-image: 
+    linear-gradient(rgb(1, 1, 55), rgb(1, 1, 55)),
+    linear-gradient(90deg, gray, black, gray);    
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+
+  animation: gradientBorder 3s linear infinite;
+  background-size: 200% 100%;
+  background-position: 0 0;
+}
+
+@keyframes gradientBorder {
+  0% { background-position: 0% 0; }
+  100% { background-position: 200% 0; }
+}
+
+
+
+.name:hover{
+  background-color:blue ;
+} 
+.sammary{
+  text-decoration: none;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 5px;
+  color: white;
+  
+  border: 2px solid transparent;
+  background-image: 
+    linear-gradient(rgb(1, 1, 55), rgb(1, 1, 55)), 
+    linear-gradient(90deg, gray, black, gray);   
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+
+  animation: gradientBorder 3s linear infinite;
+  background-size: 200% 100%;
+  background-position: 0 0;
+}
+
+@keyframes gradientBorder {
+  0% { background-position: 0% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.sammary:hover{
+  background-color: blue;
+}
+a{
+  text-decoration: none;
+}
+#contact{
+  margin-left: 200px; 
+  text-align: center;
+   margin-top: 400px;
+}
+#contact-div{
+  margin-left: 200px;
+   text-align: center; 
+  font-size: 18px;
+}
+.project-mini-1{
+  width: 300px;
+  height: 500px;
+
+}
+.title{
+  position: relative;
+  left: 700px;
+}
+.name-prog{
+  display: flex;
+  gap: 20px;
+}
+.names{
+  border: 1px solid gray;
+  color: white;
+  border-radius: 15px;
+  padding: 8px;
+  background-color: rgba(128, 128, 128, 0.293) ;
+  
+}
+.button-1{
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: black;
+  
+}
